@@ -1656,6 +1656,7 @@ const seedData = [
       { title:"Lecture 8 - Dr. Abouzaid", file:"https://drive.google.com/file/d/1c-mKMh9FRoSvP-6VmR2cih8aKZUv3XRx/view?usp=drive_link", outline:["Simple Linear Regression: introduction, dependent and independent variables", "Correlation analysis vs regression analysis", "First-order linear model: y = β + Ax + ε", "Estimating the coefficients: least squares method", "Formulas for the slope (a) and the intercept (b)", "Worked example: hourly wage vs years of service", "Prediction using the regression line", "Exercise"] },
       { title:"Lecture 9 & 10 - Dr. Abouzaid", file:"https://drive.google.com/file/d/14Zr4qj0LnJRzvewsO1VvNSI4hvKqOFak/view?usp=drive_link", outline:["Statistical inference: estimation and hypothesis testing", "Objective of estimation: estimator and estimate", "Point estimation vs interval estimation", "Confidence interval for the mean when \u03c3 is known", "Confidence level and Z\u03b1/2 values (90%, 95%, 98%, 99%)", "Example: lamp life (95% and 99% confidence intervals)", "Effect of confidence level and sample size on the interval width", "Confidence interval for the mean when \u03c3 is unknown (large sample, use S)", "Example: wages of workers (frequency table, 90% CI)", "Confidence interval for a population proportion", "Example: left-handed people (95% CI)", "Exercises"] },
       { title:"Rules of Statistics - Summary", textNote:"📝 ملحوظة: هذا الملف (ملخص القوانين) من إعداد الطالب وليس من الدكتور، فراجع القوانين مع شرح الدكتور.", outline:["Median: raw data and frequency table", "Quartiles Q1 and Q3", "Mode: raw data and frequency table", "Variance and standard deviation", "Middle interquartile range and interquartile range", "Coefficient of variation (C.V)", "Mean and range", "Pearson and Spearman correlation", "Regression (least squares method)", "Confidence intervals for the mean and the proportion"] },
+      { title:"Lecture 11 - Dr. Abouzaid (Video) 🎥", file:"https://drive.google.com/file/d/1bOYvURGQo8ZtQKFiET98Zl_Ac8iGn_96/view?usp=drive_link", outline:["Video recording of the final lecture (Lecture 11)"] },
       { title:"Study Notes - Lecture 2", file:"https://drive.google.com/file/d/1kyfw2g0Czq6UjGvF0pf_Oc1U8viwOkWm/view?usp=drive_link" },
       { title:"Study Notes - Lecture 3", file:"https://drive.google.com/file/d/12FiE4WpL4tM5L9zbHYrzuu1TPDMtJWVz/view?usp=drive_link", outline:["Calculating the Median from a frequency table", "Solution of Q1: building the table (midpoint, upper limit, ascending cumulative frequency)", "Solution of Q2: drawing the graph and locating Q2 (the 0.5 / 50% point)"] },
       { title:"Study Notes - Lecture 4", file:"https://drive.google.com/file/d/1QBnco7SRmpufsCXN08o--gA3kBrs2TEk/view?usp=drive_link", outline:["Types of Data: Nominal, Ordinal, Interval", "Descriptive Statistics vs Inferential Statistics", "Calculating the Mode from a frequency table", "Showing the Mode by graph"] },
@@ -1674,7 +1675,7 @@ let activeLevel = "الكل";
 /* ---------------- Storage helpers ---------------- */
 /* DATA_VERSION bumped whenever seedData changes, so everyone's stored copy
    (which may include courses removed later, like CSS) resets to the latest seed. */
-const DATA_VERSION = "v54";
+const DATA_VERSION = "v55";
 
 async function loadCourses(){
   try{
