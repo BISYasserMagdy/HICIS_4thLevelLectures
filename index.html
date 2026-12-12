@@ -1613,7 +1613,8 @@ const seedData = [
       { title:"Enterprise Information System - Lecture 8", file:"https://drive.google.com/file/d/1nGcbU8vZY5kNsOp6Zg2Ldw5VUqP8v7EQ/view?usp=drive_link", outline:["Information security: keeping information under your complete control", "Confidentiality and identity verification", "Content integrity", "Availability of information or service", "Non-repudiation and electronic signatures", "Aims of threats and types of attacks (eavesdropping, denial, modification, spoofing)", "Security problems: hackers and malware (viruses, worms, Trojan horses, backdoors)", "Hacking categories and espionage", "Email privacy", "Protection policies and security requirements", "Security system design: prevention, detection, deterrence, recovery, reversal", "Information security quality standards", "Network exercises (hardware, layers, devices)"] },
       { title:"Enterprise Information System - Lecture 9", file:"https://drive.google.com/file/d/1yl7qOcnnh7lcU138YhSBmX2tParLjhrc/view?usp=drive_link", outline:["Databases: definition and importance", "Access database program and basic elements: tables, queries, forms", "Advantages of forms in Access", "Reports, macros and modules", "Features of database systems", "Steps to building a database model", "Database languages", "Problems of traditional data storage", "Database system components: hardware, software, users, procedures, data", "Users: system administrator, database administrator, designer, programmers and analysts, end user", "Types of DBMS: hierarchical, network, relational", "Revision: true/false and multiple choice"] },
       { title:"Enterprise Information System - Online Midterm Questions", file:"https://drive.google.com/file/d/1YKa0bvpxeURLt36HF11UBL_cBHqs0Td6/view?usp=drive_link", outline:[{text:"أسئلة الميدترم الأونلاين اللي جت فعلاً في الامتحان — مهم جدًا!", highlight:true},{text:"⚠️ دي صور من الامتحان نفسه والإجابات المعلّمة فيها هي اللي اختارها الطالب، مش بالضرورة الصح — راجع كل إجابة قبل ما تعتمد عليها.", highlight:true}] },
-      { title:"Enterprise Information System - Book", file:"https://drive.google.com/file/d/1liqNJuc81x6hdXRKHbFd0xAfVMa6dnnG/view?usp=drive_link" }
+      { title:"Enterprise Information System - Book", file:"https://drive.google.com/file/d/1liqNJuc81x6hdXRKHbFd0xAfVMa6dnnG/view?usp=drive_link" },
+      { title:"Enterprise Information System - Doctor's Summary (Lecture 10)", file:"https://drive.google.com/file/d/16qxZBZc-08E9nzZJpLHBMILtc2nKzyV6/view?usp=drive_link", noExam:true, textNote:"⚠️ ملحوظة: ده ملخص من الدكتورة اتبعت وقت المحاضرة 11، لكنه مش بيغطي كل حاجة في المنهج، فمينفعش تعتمد عليه لوحده وراجع المحاضرات كاملة.", outline:["Chapter 1: Enterprise objectives, departments, types of organizations, types of EIS and ERP, ERP challenges","Chapter 2: Information systems elements and components"] }
     ] },
   { id:"c3", level:"الفرقة الرابعة - الترم الأول", name:"Public Finance", doctor:"د. خالد تعيلب", ta:"", day:"الاثنين", time:"8:30 - 9:45", room:"", link:"https://drive.google.com/file/d/1WwzOJF0j8ISjcZXP1-FP39N9N1OTvMMw/view?usp=drive_link",
     lectures:[
@@ -1676,7 +1677,7 @@ let activeLevel = "الكل";
 /* ---------------- Storage helpers ---------------- */
 /* DATA_VERSION bumped whenever seedData changes, so everyone's stored copy
    (which may include courses removed later, like CSS) resets to the latest seed. */
-const DATA_VERSION = "v57";
+const DATA_VERSION = "v58";
 
 async function loadCourses(){
   try{
